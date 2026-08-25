@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noble Coatings| Sydney Painters</title>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="images/Logo.png" alt="Noble Coatings Logo">
+        </a>
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <nav id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact-us.html">Contact Us</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Sydney's Trusted Painting & Decorating Specialists</h1>
+        <p>Residential • Commercial • Builders • Real Estate • Renovations</p>
+
+        <a class="btn" href="contact-us.html">Get Free Quote</a>
+    </div>
+</section>
+
+<section class="intro">
+    <h2>Professional Painting You Can Trust</h2>
+    <p>
+        Noble Coatings delivers high-quality interior and exterior painting services across Sydney.
+        We work with homeowners, builders, real estate agents, and renovators.
+    </p>
+</section>
+
+<section class="highlights">
+    <div class="card">✔ 12+ Years Experience</div>
+    <div class="card">✔ Clean & Professional Finish</div>
+    <div class="card">✔ Residential & Commercial Experts</div>
+    <div class="card">✔ Reliable & On-Time Service</div>
+</section>
+
+<footer>
+    <p>© Noble Coatings</p>
+    <p>📞 0470 200 750 | ✉️ perfectpaintingau@gmail.com</p>
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/share/1E2oHMc55m/?mibextid=wwXIfr" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+        </a>
+
+        <a href="https://www.instagram.com/perfecthousepainting/" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram">
+        </a>
+    </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const menuToggle = document.getElementById("menu-toggle");
+    const navMenu = document.getElementById("nav-menu");
+
+    menuToggle.addEventListener("click", function () {
+        navMenu.classList.toggle("active");
+    });
+});
+</script>
+</body>
+</html>
